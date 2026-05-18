@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "WFGisIjUUfxbsuNimUcpT"
+uri = "file://perceptron_placas_vehiculares.zip"
+type = "unspecified"
+title = "Perceptrón Simple — Placas Vehiculares (.ipynb)"
