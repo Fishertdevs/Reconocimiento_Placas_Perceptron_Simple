@@ -6,3 +6,9 @@ id = "WFGisIjUUfxbsuNimUcpT"
 uri = "file://perceptron_placas_vehiculares.zip"
 type = "unspecified"
 title = "Perceptrón Simple — Placas Vehiculares (.ipynb)"
+
+[[outputs]]
+id = "Z_P3I_qfbqv_w6XwHpk3D"
+uri = "file://perceptron_placas_REAL_COMPLETO.zip"
+type = "unspecified"
+title = "Perceptrón Placas Vehiculares — Proyecto Completo REAL (.ipynb)"
